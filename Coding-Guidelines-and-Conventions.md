@@ -4,9 +4,9 @@
 * Semi-colons are not required at the EOL in Lua, and therefore should not be used.
 * LF should be used for end of file. This can be set in your text editor.
 * Non-overwriting variable names should be used in functions (ply instead of player, for example).
-* Serverside files should be prefixed with sv_
-* Shared files should be prefixed with sh_
-* Clientside files should be prefixed with cl_
+* Serverside files must be prefixed with sv_
+* Shared files must be prefixed with sh_
+* Clientside files must be prefixed with cl_
 
 ## Variable Naming ##
 
