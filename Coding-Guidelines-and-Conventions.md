@@ -13,10 +13,10 @@
 Camelcase should be the standard used when naming variables.
 
 ```lua
-//Do this
+--Do this
 local totalAmount = 0
 
-//Don't do this
+--Don't do this
 local total_amount = 0
 ```
 
@@ -27,17 +27,17 @@ local total_amount = 0
 Statements should be wrapped in parentheses with no spaces before text
 
 ```lua
-//Do this
+--Do this
 if (money >= 500) then
     ...
 end
 
-//Don't do this
+--Don't do this
 if money >= 500 then
     ...
 end
 
-//Or this
+--Or this
 if ( money >= 500 ) then
     ...
 end
@@ -47,12 +47,12 @@ end
 No line padding is required after the statement or before the end.
 
 ```lua
-//Do this
+--Do this
 if (x) then
     ...
 end
 
-//Don't do this
+--Don't do this
 if (x) then
 
     ...
@@ -65,12 +65,12 @@ end
 Use && and || for and + or, with a space between operators.
 
 ```lua
-//Do this
+--Do this
 if (x && y) then
     ...
 end
 
-//Don't do this
+--Don't do this
 if (x and y) then
     ...
 end
@@ -81,12 +81,12 @@ end
 Double quotes should be used when defining a string. When needed in a string, either escape double quotes or use single quotes dependent on the situation.
 
 ```lua
-//Do this
+--Do this
 local name = "Conn's House"
-//or
+--or
 local nick = "\"Player123\""
 
-//Don't do this
+--Don't do this
 local name = 'Conn'
 ```
 
@@ -95,10 +95,10 @@ local name = 'Conn'
 NW2Vars should be used in place of NWVars. These lack any documentation on the Garry's Mod Wiki, however they have the same syntax as NWVars with much better performance.
 
 ```lua
-//Do this
+--Do this
 Entity:SetNW2Int("Money", 5000)
 local money = Entity:GetNW2Int("Money", 0)
-//Don't do this
+--Don't do this
 Entity:SetNWInt("Money", 5000)
 local money = Entity:GetNWInt("Money", 0)
 ```
