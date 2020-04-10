@@ -19,6 +19,7 @@ Of text ]]--
 
 // Don't do this
 --Or this
+```
 
 ## Variable Naming ##
 
