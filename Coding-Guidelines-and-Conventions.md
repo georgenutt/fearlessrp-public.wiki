@@ -1,10 +1,10 @@
-##General Notes##
+## General Notes ##
 
 * Tabs should be used in code rather than spaces. This allows for easier navigation of code.
 * Semi-colons are not required at the EOL in Lua, and therefore should not be used.
 * 
 * 
-##Variable Naming##
+## Variable Naming ##
 
 Camelcase should be the standard used when naming variables.
 
@@ -16,9 +16,9 @@ local totalAmount = 0
 local total_amount = 0
 ```
 
-##Statements##
+## Statements ##
 
-#Parentheses#
+# Parentheses #
 
 Statements should be wrapped in parentheses with no spaces before text
 
@@ -39,7 +39,7 @@ if ( money >= 500 ) then
 end
 ```
 
-#Padding
+# Padding #
 No line padding is required after the statement or before the end.
 
 ```lua
@@ -56,7 +56,7 @@ if (x) then
 end
 ```
 
-##Operators##
+## Operators ##
 
 Use && and || for and + or.
 
