@@ -18,7 +18,7 @@ local total_amount = 0
 
 ## Statements ##
 
-# Parentheses #
+### Parentheses ###
 
 Statements should be wrapped in parentheses with no spaces before text
 
@@ -39,7 +39,7 @@ if ( money >= 500 ) then
 end
 ```
 
-# Padding #
+### Padding ###
 No line padding is required after the statement or before the end.
 
 ```lua
@@ -56,7 +56,7 @@ if (x) then
 end
 ```
 
-## Operators ##
+### Operators ###
 
 Use && and || for and + or.
 
