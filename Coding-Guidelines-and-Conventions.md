@@ -14,9 +14,11 @@ Camelcase should be the standard used when naming variables.
 
 ```lua
 --Do this
+
 local totalAmount = 0
 
 --Don't do this
+
 local total_amount = 0
 ```
 
@@ -28,16 +30,19 @@ Statements should be wrapped in parentheses with no spaces before text
 
 ```lua
 --Do this
+
 if (money >= 500) then
     ...
 end
 
 --Don't do this
+
 if money >= 500 then
     ...
 end
 
 --Or this
+
 if ( money >= 500 ) then
     ...
 end
@@ -48,11 +53,13 @@ No line padding is required after the statement or before the end.
 
 ```lua
 --Do this
+
 if (x) then
     ...
 end
 
 --Don't do this
+
 if (x) then
 
     ...
@@ -66,11 +73,13 @@ Use && and || for and + or, with a space between operators.
 
 ```lua
 --Do this
+
 if (x && y) then
     ...
 end
 
 --Don't do this
+
 if (x and y) then
     ...
 end
@@ -82,11 +91,13 @@ Double quotes should be used when defining a string. When needed in a string, ei
 
 ```lua
 --Do this
+
 local name = "Conn's House"
 --or
 local nick = "\"Player123\""
 
 --Don't do this
+
 local name = 'Conn'
 ```
 
@@ -96,9 +107,12 @@ NW2Vars should be used in place of NWVars. These lack any documentation on the G
 
 ```lua
 --Do this
+
 Entity:SetNW2Int("Money", 5000)
 local money = Entity:GetNW2Int("Money", 0)
+
 --Don't do this
+
 Entity:SetNWInt("Money", 5000)
 local money = Entity:GetNWInt("Money", 0)
 ```
