@@ -8,6 +8,18 @@
 * Shared files must be prefixed with sh_
 * Clientside files must be prefixed with cl_
 
+## Commenting ##
+
+Comments should use -- ... and --[[...]]-- with whitespace.
+
+```lua
+-- Do this
+--[[ Do this for multiple lines
+Of text ]]--
+
+// Don't do this
+--Or this
+
 ## Variable Naming ##
 
 Camelcase should be the standard used when naming variables.
